@@ -113,6 +113,7 @@ function defineTests (babel, babelPlugins) {
       var result = babel.transformFileSync('./fixtures/has-inline-source-map.js', {
         babelrc: false,
         configFile: false,
+        sourceMaps: true,
         plugins: [
           [makeVisitor, {
             include: ['fixtures/has-inline-source-map.js']
@@ -126,6 +127,7 @@ function defineTests (babel, babelPlugins) {
       var result = babel.transformFileSync('./fixtures/has-inline-source-map.js', {
         babelrc: false,
         configFile: false,
+        sourceMaps: true,
         plugins: [
           [makeVisitor, {
             include: ['fixtures/has-inline-source-map.js'],
